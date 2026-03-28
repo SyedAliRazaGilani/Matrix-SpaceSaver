@@ -123,7 +123,7 @@ This project is open source under the MIT License - do cool stuff with it! 🎉
 
 ## 👨‍💻 Author
 
-Made with ❤️ by Zanjeel T. Sahi
+Ali Gilani
 
 ## 🙏 Thanks To
 
